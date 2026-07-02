@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá! Eu sou Carlos Eduardo Meurer
 
-<!--
-**klocq/klocq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduando em Ciência da Informação - UFSC
 
-Here are some ideas to get you started:
+Tenho interesse em:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Banco de Dados
+- SQL
+- Ciência de Dados
+- LGPD
+- Desenvolvimento de Software
+
+## Tecnologias
+
+- Python
+- MySQL
+- SQL
+- Git
+- UML
+- Power BI
+- R
+
+## Projetos
+
+- Sistema Bancário
+- Dashboard Vodafone
+- Exercícios Beecrowd
+- Projeto de Informatização
+- Projeto LGPD
